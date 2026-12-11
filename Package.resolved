@@ -331,7 +331,7 @@
       "location" : "https://github.com/apple/swift-system.git",
       "state" : {
         "branch" : "1.5.0",
-        "revision" : "640e5755b5826f4437eaeedd366fd776737db62c"
+        "revision" : "97add3185a407c9c2a8b5a09578c49bda2706dba"
       }
     },
     {
